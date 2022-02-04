@@ -42,14 +42,14 @@
 |         review          |      varchar(255)    |       not null      |
 |         rating          |        integer       |       --------      |
 
-## `Wishlissts`
+## `Wishlists`
 |       column name       |       datatype       |       details       |
 |       -----------       |       --------       |       -------       |
 |           id            |        integer       |     not null, PK    |
 |         userId          |        integer       |       not null      |
 |          name           |      varchar(50)     |   not null, unique  |
 
-## `Wishlissts_Details`
+## `Wishlist_Details`
 |       column name       |       datatype       |       details       |
 |       -----------       |       --------       |       -------       |
 |       wishlistId        |        integer       |       not null      |
