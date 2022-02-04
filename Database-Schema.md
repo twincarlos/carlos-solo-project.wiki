@@ -41,3 +41,16 @@
 |         userId          |        integer       |       not null      |
 |         review          |      varchar(255)    |       not null      |
 |         rating          |        integer       |       --------      |
+
+## `Wishlissts`
+|       column name       |       datatype       |       details       |
+|       -----------       |       --------       |       -------       |
+|           id            |        integer       |     not null, PK    |
+|         userId          |        integer       |       not null      |
+|          name           |      varchar(50)     |   not null, unique  |
+
+## `Wishlissts_Details`
+|       column name       |       datatype       |       details       |
+|       -----------       |       --------       |       -------       |
+|       wishlistId        |        integer       |       not null      |
+|         spotId          |        integer       |       not null      |
