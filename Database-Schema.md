@@ -39,7 +39,7 @@
 |           id            |        integer       |     not null, PK    |
 |         spotId          |        integer       |       not null      |
 |         userId          |        integer       |       not null      |
-|         review          |      varchar(255)    |       not null      |
+|         review          |        varchar       |       not null      |
 |         rating          |        integer       |       --------      |
 
 ## `Wishlists`
@@ -54,3 +54,10 @@
 |       -----------       |       --------       |       -------       |
 |       wishlistId        |        integer       |       not null      |
 |         spotId          |        integer       |       not null      |
+
+## `Images`
+|       column name       |       datatype       |       details       |
+|       -----------       |       --------       |       -------       |
+|           id            |        integer       |     not null, PK    |
+|         spotId          |        integer       |       not null      |
+|           url           |        varchar       |       not null      |
