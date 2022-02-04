@@ -14,12 +14,30 @@
 |           id            |       integer        |      not null, PK   |
 |           name          |      varchar(50)     |   not null, unique  |
 |         userId          |       integer        |       not null      |
-|        address        |      varchar(50)     |       not null      |
-|         city        |      varchar(50)     |       not null      |
-|      state     |      varchar(50)     |       not null      |
-|          country         |        boolean       |       not null      |
-|          country         |        boolean       |       not null      |
-|          country         |        boolean       |       not null      |
-|          country         |        boolean       |       not null      |
-|          country         |        boolean       |       not null      |
-|          country         |        boolean       |       not null      |
+|         address         |      varchar(50)     |   not null, unique  |
+|           city          |      varchar(50)     |       not null      |
+|          state          |      varchar(50)     |       not null      |
+|          country        |      varchar(50)     |       not null      |
+|         lattitude       |        decimal       |       not null      |
+|         longitude       |        decimal       |       not null      |
+|          price          |        decimal       |       not null      |
+|        numOfGuests      |        integer       |       not null      |
+|          rating         |        decimal       |       not null      |
+
+## `Bookings`
+|       column name       |       datatype       |       details       |
+|       -----------       |       --------       |       -------       |
+|           id            |       integer        |     not null, PK    |
+|         spotId          |       integer        |       not null      |
+|         userId          |       integer        |       not null      |
+|        startDate        |       datetime       |       not null      |
+|         endDate         |       datetime       |       not null      |
+
+## `Reviews`
+|       column name       |       datatype       |       details       |
+|       -----------       |       --------       |       -------       |
+|           id            |        integer       |     not null, PK    |
+|         spotId          |        integer       |       not null      |
+|         userId          |        integer       |       not null      |
+|         review          |      varchar(255)    |       not null      |
+|         rating          |        integer       |       --------      |
