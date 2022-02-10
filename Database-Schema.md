@@ -7,6 +7,7 @@
 |         lastName        |      varchar(50)     |       not null      |
 |      hashedPassword     |      varchar(50)     |       not null      |
 |          isHost         |        boolean       |       not null      |
+|          image          |        varchar       |       not null      |
 
 ## `Spots`
 |       column name       |       datatype       |       details       |
@@ -30,8 +31,9 @@
 |           id            |       integer        |     not null, PK    |
 |         spotId          |       integer        |       not null      |
 |         userId          |       integer        |       not null      |
-|        startDate        |       datetime       |       not null      |
-|         endDate         |       datetime       |       not null      |
+|         checkIn         |    datetime-local    |       not null      |
+|         checkOut        |    datetime-local    |       not null      |
+|          status         |        varchar       |       not null      |
 
 ## `Reviews`
 |       column name       |       datatype       |       details       |
