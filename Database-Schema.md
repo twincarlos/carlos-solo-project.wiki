@@ -31,8 +31,8 @@
 |           id            |       integer        |     not null, PK    |
 |         spotId          |       integer        |       not null      |
 |         userId          |       integer        |       not null      |
-|         checkIn         |    datetime-local    |       not null      |
-|         checkOut        |    datetime-local    |       not null      |
+|         checkIn         |         date         |       not null      |
+|         checkOut        |         date         |       not null      |
 |          status         |        varchar       |       not null      |
 
 ## `Reviews`
