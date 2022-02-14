@@ -34,6 +34,7 @@
 |         checkIn         |         date         |       not null      |
 |         checkOut        |         date         |       not null      |
 |          status         |        varchar       |       not null      |
+|          image          |        varchar       |       not null      |
 
 ## `Reviews`
 |       column name       |       datatype       |       details       |
@@ -43,23 +44,3 @@
 |         userId          |        integer       |       not null      |
 |         review          |        varchar       |       not null      |
 |         rating          |        integer       |       --------      |
-
-## `Wishlists`
-|       column name       |       datatype       |       details       |
-|       -----------       |       --------       |       -------       |
-|           id            |        integer       |     not null, PK    |
-|         userId          |        integer       |       not null      |
-|          name           |      varchar(50)     |   not null, unique  |
-
-## `Wishlist_Details`
-|       column name       |       datatype       |       details       |
-|       -----------       |       --------       |       -------       |
-|       wishlistId        |        integer       |       not null      |
-|         spotId          |        integer       |       not null      |
-
-## `Images`
-|       column name       |       datatype       |       details       |
-|       -----------       |       --------       |       -------       |
-|           id            |        integer       |     not null, PK    |
-|         spotId          |        integer       |       not null      |
-|           url           |        varchar       |       not null      |
