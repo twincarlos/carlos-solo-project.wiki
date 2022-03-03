@@ -1,8 +1,8 @@
 # MVP List
-Airbnb Deluxe, an Airbnb clone where users customers can book spots for a desired amount of time at a certain price. This clone is designed specifically for customers who want only the most luxurious and expensive listings.
+Airbnb Deluxe, an Airbnb clone where users can book spots for a desired amount of time at a certain price. This clone is designed specifically for customers who want only the most luxurious and expensive listings.
 
 ## 1. New account creation, log in, log out, and guest/demo login.
-* Users can sign up, log in, and lot out.
+* Users can sign up, log in, and log out.
 * Users can log in as a demo user with the click of a button.
 * Certain features can only be accessed by logged in users, such as:
   * Create wishlists.
